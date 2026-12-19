@@ -1,4 +1,26 @@
+<div align="center">
+
 # Cyclotone
+
+<p align="center">
+  <a href="https://rubygems.org/gems/cyclotone"><img src="https://img.shields.io/gem/v/cyclotone?style=flat-square&amp;label=gem&amp;color=319e8c&amp;logo=rubygems&amp;logoColor=white" alt="RubyGems version"></a>
+  <a href="https://rubygems.org/gems/cyclotone"><img src="https://img.shields.io/gem/dt/cyclotone?style=flat-square&amp;label=downloads&amp;color=4d69af" alt="Total RubyGems downloads"></a>
+  <a href="cyclotone.gemspec"><img src="https://img.shields.io/badge/Ruby-3.1%2B-cc342d?style=flat-square&amp;logo=ruby&amp;logoColor=white" alt="Ruby &gt;= 3.1"></a>
+  <a href="https://github.com/ydah/cyclotone/actions/workflows/main.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/cyclotone/main.yml?style=flat-square&amp;branch=main&amp;label=CI" alt="CI status"></a>
+  <a href="LICENSE.txt"><img src="https://img.shields.io/badge/license-MIT-356aa0?style=flat-square" alt="MIT license"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ydah/cyclotone/actions/workflows/codeql.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/cyclotone/codeql.yml?style=flat-square&amp;branch=main&amp;label=CodeQL" alt="CodeQL status"></a>
+  <a href="https://github.com/ydah/cyclotone/actions/workflows/zizmor.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/cyclotone/zizmor.yml?style=flat-square&amp;branch=main&amp;label=zizmor" alt="zizmor status"></a>
+  <a href="https://github.com/ydah/cyclotone/issues"><img src="https://img.shields.io/github/issues/ydah/cyclotone?style=flat-square&amp;label=issues" alt="Open issues"></a>
+</p>
+
+<p align="center">
+  <a href="#requirements">Requirements</a> · <a href="#installation">Installation</a> · <a href="#quick-start">Quick Start</a> · <a href="#development">Development</a> · <a href="#contributing">Contributing</a>
+</p>
+
+</div>
 
 Pattern-based live coding primitives for Ruby. Cyclotone provides rational-time spans, immutable pattern events, a compact mini-notation, and OSC/MIDI backends for music workflows.
 
