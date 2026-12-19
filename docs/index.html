@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compose patterns in time | cyclotone</title>
+  <meta name="description" content="A Ruby live coding toolkit for composing musical patterns with rational time and OSC/MIDI output.">
+  <link rel="icon" href="./gem.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header>
+  <nav aria-label="Project">
+    <a class="brand" href="./"><img src="./gem.svg" width="36" height="36" alt="">cyclotone</a>
+    <a href="https://github.com/ydah/cyclotone">GitHub <span aria-hidden="true">↗</span></a>
+  </nav>
+</header>
+<main>
+  <div class="intro">
+    <h1>Compose patterns in time</h1>
+    <p>A Ruby live coding toolkit for composing musical patterns with rational time and OSC/MIDI output.</p>
+    <div class="actions">
+      <a class="primary" href="#start">Get started <span aria-hidden="true">→</span></a>
+      <a href="https://github.com/ydah/cyclotone#readme">Read the docs</a>
+    </div>
+  </div>
+  <div class="start" id="start">
+    <section>
+      <h2>Quick start</h2>
+      <p>Install from RubyGems with Ruby ≥ 3.1.</p>
+      <pre><code>gem install cyclotone</code></pre>
+      <a href="https://github.com/ydah/cyclotone#requirements">Requirements on GitHub</a>
+      <a href="https://rubygems.org/gems/cyclotone">Releases on RubyGems</a>
+    </section>
+    <section class="example">
+      <h2>Example <small>Ruby</small></h2>
+      <pre tabindex="0"><code>require "cyclotone"
+include Cyclotone::DSL
+
+setcps Rational(9, 16)
+
+d1 s("bd sd:3 [~ bd] sd").gain(0.8)
+d2 note("0 2 4 7").scale(:minor, root: "c4").s("superpiano")
+d3 s("hh*8").every(4) { |pattern| pattern.fast(2) }.sometimes { |pattern| pattern.degrade }</code></pre>
+      <a href="https://github.com/ydah/cyclotone#quick-start">View example on main <span aria-hidden="true">↗</span></a>
+    </section>
+  </div>
+</main>
+<footer>
+  <a href="https://rubygems.org/gems/cyclotone">RubyGems</a>
+  <a href="https://github.com/ydah/cyclotone#readme">README</a>
+  <a href="https://github.com/ydah/cyclotone/issues">Issues</a>
+</footer>
+</body>
+</html>
